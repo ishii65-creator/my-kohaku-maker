@@ -1,0 +1,1827 @@
+[
+  {
+    "id": "aiko",
+    "name": "aiko",
+    "kana": "あいこ",
+    "aliases": ["アイコ"],
+    "defaultTeam": "red",
+    "pastAppearances": 15,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "aimyon",
+    "name": "あいみょん",
+    "kana": "あいみょん",
+    "aliases": ["aimyon", "アイミョン"],
+    "defaultTeam": "red",
+    "pastAppearances": 7,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "illit",
+    "name": "ILLIT",
+    "kana": "あいりっと",
+    "aliases": ["アイリット", "あいるいっと"],
+    "defaultTeam": "red",
+    "pastAppearances": 2,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "ai",
+    "name": "AI",
+    "kana": "あい",
+    "aliases": ["アイ"],
+    "defaultTeam": "red",
+    "pastAppearances": 5,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "atarashii-gakkou",
+    "name": "新しい学校のリーダーズ",
+    "kana": "あたらしいがっこうのりーだーず",
+    "aliases": ["AG", "りーだーず", "ATARASHII GAKKO"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "ado",
+    "name": "Ado",
+    "kana": "あど",
+    "aliases": ["アド", "うた"],
+    "defaultTeam": "red",
+    "pastAppearances": 2,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "ano",
+    "name": "ano",
+    "kana": "あの",
+    "aliases": ["あのちゃん", "アノ"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "ayaka",
+    "name": "絢香",
+    "kana": "あやか",
+    "aliases": ["アヤカ", "ayaka"],
+    "defaultTeam": "red",
+    "pastAppearances": 8,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "ikimonogakari",
+    "name": "いきものがかり",
+    "kana": "いきものがかり",
+    "aliases": ["いきもの", "吉岡聖恵"],
+    "defaultTeam": "red",
+    "pastAppearances": 11,
+    "genres": ["J-POP", "バンド"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "ishikawa-sayuri",
+    "name": "石川さゆり",
+    "kana": "いしかわさゆり",
+    "aliases": ["さゆり"],
+    "defaultTeam": "red",
+    "pastAppearances": 48,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "iruka",
+    "name": "イルカ",
+    "kana": "いるか",
+    "aliases": ["いるか"],
+    "defaultTeam": "red",
+    "pastAppearances": 2,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "ikura-lilas",
+    "name": "幾田りら",
+    "kana": "いくたりら",
+    "aliases": ["ikura", "りら"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "utada-hikaru",
+    "name": "宇多田ヒカル",
+    "kana": "うただひかる",
+    "aliases": ["ヒッキー", "utada"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "uru",
+    "name": "Uru",
+    "kana": "うる",
+    "aliases": ["ウル"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "akb48",
+    "name": "AKB48",
+    "kana": "えーけーびーふぉーてぃーえいと",
+    "aliases": ["えーけーびー", "AKB"],
+    "defaultTeam": "red",
+    "pastAppearances": 13,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "aespa",
+    "name": "aespa",
+    "kana": "えすぱ",
+    "aliases": ["エスパ"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "aimer",
+    "name": "Aimer",
+    "kana": "えめ",
+    "aliases": ["エメ"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "ive",
+    "name": "IVE",
+    "kana": "あいぶ",
+    "aliases": ["アイヴ", "アイブ"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "otsuka-ai",
+    "name": "大塚 愛",
+    "kana": "おおつかあい",
+    "aliases": ["おおつか", "ai otsuka"],
+    "defaultTeam": "red",
+    "pastAppearances": 6,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "kaela",
+    "name": "木村カエラ",
+    "kana": "きむらかえら",
+    "aliases": ["カエラ"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "candy-tune",
+    "name": "CANDY TUNE",
+    "kana": "きゃんでぃーちゅーん",
+    "aliases": ["きゃんちゅー", "キャンチュー"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "kyary",
+    "name": "きゃりーぱみゅぱみゅ",
+    "kana": "きゃりーぱみゅぱみゅ",
+    "aliases": ["きゃりー", "KPP"],
+    "defaultTeam": "red",
+    "pastAppearances": 3,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "cutie-street",
+    "name": "CUTIE STREET",
+    "kana": "きゅーてぃーすとりーと",
+    "aliases": ["きゅーすと", "キュースト"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "kudo-shizuka",
+    "name": "工藤静香",
+    "kana": "くどうしずか",
+    "aliases": ["しーちゃん"],
+    "defaultTeam": "red",
+    "pastAppearances": 9,
+    "genres": ["演歌・歌謡曲", "J-POP"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "koda-kumi",
+    "name": "倖田來未",
+    "kana": "こうだくみ",
+    "aliases": ["くぅちゃん"],
+    "defaultTeam": "red",
+    "pastAppearances": 8,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "sakamoto-fuyumi",
+    "name": "坂本冬美",
+    "kana": "さかもとふゆみ",
+    "aliases": ["冬美"],
+    "defaultTeam": "red",
+    "pastAppearances": 37,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "sakurazaka46",
+    "name": "櫻坂46",
+    "kana": "さくらざかふぉーてぃーしっくす",
+    "aliases": ["さくらざか", "櫻坂"],
+    "defaultTeam": "red",
+    "pastAppearances": 4,
+    "genres": ["アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "shiina-ringo",
+    "name": "椎名林檎",
+    "kana": "しいなりんご",
+    "aliases": ["りんご", "東京事変"],
+    "defaultTeam": "red",
+    "pastAppearances": 9,
+    "genres": ["J-POP", "バンド"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "suisei-hoshimachi",
+    "name": "星街すいせい",
+    "kana": "ほしまちすいせい",
+    "aliases": ["すいちゃん", "ほしまち", "ホロライブ"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "superfly",
+    "name": "Superfly",
+    "kana": "すーぱーふらい",
+    "aliases": ["スーパーフライ", "越智志帆"],
+    "defaultTeam": "red",
+    "pastAppearances": 8,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "suisou-tuki",
+    "name": "tuki.",
+    "kana": "つき",
+    "aliases": ["ツキ", "tuki"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "chanmina",
+    "name": "ちゃんみな",
+    "kana": "ちゃんみな",
+    "aliases": ["CHANMINA", "チャンミナ"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "tendo-yoshimi",
+    "name": "天童よしみ",
+    "kana": "てんどうよしみ",
+    "aliases": ["よしみ"],
+    "defaultTeam": "red",
+    "pastAppearances": 30,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "twice",
+    "name": "TWICE",
+    "kana": "とぅわいす",
+    "aliases": ["トゥワイス", "トワイス"],
+    "defaultTeam": "red",
+    "pastAppearances": 5,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "tokimeki-sendenbu",
+    "name": "超ときめき♡宣伝部",
+    "kana": "ちょうときめきせんでんぶ",
+    "aliases": ["とき宣", "ときせん", "超ときめき宣伝部"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "nakamori-akina",
+    "name": "中森明菜",
+    "kana": "なかもりあきな",
+    "aliases": ["明菜"],
+    "defaultTeam": "red",
+    "pastAppearances": 7,
+    "genres": ["演歌・歌謡曲", "アイドル"],
+    "eras": ["昭和", "平成"]
+  },
+  {
+    "id": "niziu",
+    "name": "NiziU",
+    "kana": "にじゅー",
+    "aliases": ["ニジュー", "にじゅう"],
+    "defaultTeam": "red",
+    "pastAppearances": 4,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "nishino-kana",
+    "name": "西野カナ",
+    "kana": "にしのかな",
+    "aliases": ["カナやん"],
+    "defaultTeam": "red",
+    "pastAppearances": 10,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "newjeans",
+    "name": "NewJeans",
+    "kana": "にゅーじーんず",
+    "aliases": ["ニュージーンズ", "ニュジ"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "nogizaka46",
+    "name": "乃木坂46",
+    "kana": "のぎざかふぉーてぃーしっくす",
+    "aliases": ["のぎざか", "乃木坂"],
+    "defaultTeam": "red",
+    "pastAppearances": 11,
+    "genres": ["アイドル"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "hana",
+    "name": "HANA",
+    "kana": "はな",
+    "aliases": ["ハナ", "ノノガ", "No No Girls"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["J-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "perfume",
+    "name": "Perfume",
+    "kana": "ぱふゅーむ",
+    "aliases": ["パフューム"],
+    "defaultTeam": "red",
+    "pastAppearances": 17,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "hamasaki-ayumi",
+    "name": "浜崎あゆみ",
+    "kana": "はまさきあゆみ",
+    "aliases": ["あゆ", "ayu"],
+    "defaultTeam": "red",
+    "pastAppearances": 15,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "hinatazaka46",
+    "name": "日向坂46",
+    "kana": "ひなたざかふぉーてぃーしっくす",
+    "aliases": ["ひなたざか", "日向坂"],
+    "defaultTeam": "red",
+    "pastAppearances": 4,
+    "genres": ["アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "hitsuji-bungaku",
+    "name": "羊文学",
+    "kana": "ひつじぶんがく",
+    "aliases": ["ひつじ"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["バンド", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "fruits-zipper",
+    "name": "FRUITS ZIPPER",
+    "kana": "ふるーつじっぱー",
+    "aliases": ["ふるっぱー", "フルッパー"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "babymonster",
+    "name": "BABYMONSTER",
+    "kana": "べびーもんすたー",
+    "aliases": ["ベビモン", "べびもん"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "babymetal",
+    "name": "BABYMETAL",
+    "kana": "べびーめたる",
+    "aliases": ["ベビメタ", "べびめた"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["バンド", "アイドル"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "matsuda-seiko",
+    "name": "松田聖子",
+    "kana": "まつだせいこ",
+    "aliases": ["聖子ちゃん"],
+    "defaultTeam": "red",
+    "pastAppearances": 25,
+    "genres": ["演歌・歌謡曲", "アイドル"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "milet",
+    "name": "milet",
+    "kana": "みれい",
+    "aliases": ["ミレイ"],
+    "defaultTeam": "red",
+    "pastAppearances": 4,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "misia",
+    "name": "MISIA",
+    "kana": "みーしゃ",
+    "aliases": ["ミーシャ"],
+    "defaultTeam": "red",
+    "pastAppearances": 10,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "me-i",
+    "name": "ME:I",
+    "kana": "みーあい",
+    "aliases": ["ミーアイ", "みいあい"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "mizumori-kaori",
+    "name": "水森かおり",
+    "kana": "みずもりかおり",
+    "aliases": ["かおり"],
+    "defaultTeam": "red",
+    "pastAppearances": 23,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "misamo",
+    "name": "MISAMO",
+    "kana": "みさも",
+    "aliases": ["ミサモ"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "moritaka-chisato",
+    "name": "森高千里",
+    "kana": "もりたかちさと",
+    "aliases": ["森高"],
+    "defaultTeam": "red",
+    "pastAppearances": 6,
+    "genres": ["J-POP", "演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "yoasobi",
+    "name": "YOASOBI",
+    "kana": "よあそび",
+    "aliases": ["ヨアソビ", "Ayase", "ikura"],
+    "defaultTeam": "red",
+    "pastAppearances": 3,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "yorushika",
+    "name": "ヨルシカ",
+    "kana": "よるしか",
+    "aliases": ["yorushika", "suis", "n-buna"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["バンド", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "ryokuoushoku",
+    "name": "緑黄色社会",
+    "kana": "りょくおうしょくしゃかい",
+    "aliases": ["リョクシャカ", "りょくしゃか"],
+    "defaultTeam": "red",
+    "pastAppearances": 3,
+    "genres": ["バンド", "J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "lisa",
+    "name": "LiSA",
+    "kana": "りさ",
+    "aliases": ["リサ"],
+    "defaultTeam": "red",
+    "pastAppearances": 4,
+    "genres": ["アニソン", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "le-sserafim",
+    "name": "LE SSERAFIM",
+    "kana": "るせらふぃむ",
+    "aliases": ["ルセラ", "るせら", "ルセラフィム"],
+    "defaultTeam": "red",
+    "pastAppearances": 3,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "zutomayo",
+    "name": "ずっと真夜中でいいのに。",
+    "kana": "ずっとまよなかでいいのに",
+    "aliases": ["ずとまよ", "ズトマヨ", "ZUTOMAYO", "ACAね"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["バンド", "J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "equal-love",
+    "name": "=LOVE",
+    "kana": "いこーるらぶ",
+    "aliases": ["イコラブ", "いこらぶ"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "iwasa-mayumi",
+    "name": "丘みどり",
+    "kana": "おかみどり",
+    "aliases": ["みどり"],
+    "defaultTeam": "red",
+    "pastAppearances": 3,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "iwazaki-hiromi",
+    "name": "岩崎宏美",
+    "kana": "いわさきひろみ",
+    "aliases": ["ひろみ"],
+    "defaultTeam": "red",
+    "pastAppearances": 15,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "ai-na-the-end",
+    "name": "アイナ・ジ・エンド",
+    "kana": "あいなじえんど",
+    "aliases": ["アイナ", "BiSH"],
+    "defaultTeam": "red",
+    "pastAppearances": 1,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "takahashi-mariko",
+    "name": "髙橋真梨子",
+    "kana": "たかはしまりこ",
+    "aliases": ["高橋真梨子"],
+    "defaultTeam": "red",
+    "pastAppearances": 7,
+    "genres": ["演歌・歌謡曲", "J-POP"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "ichikawa-yukino",
+    "name": "市川由紀乃",
+    "kana": "いちかわゆきの",
+    "aliases": ["ゆきの"],
+    "defaultTeam": "red",
+    "pastAppearances": 2,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "fuji-ayako",
+    "name": "藤あや子",
+    "kana": "ふじあやこ",
+    "aliases": ["あや子"],
+    "defaultTeam": "red",
+    "pastAppearances": 21,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "morning-musume",
+    "name": "モーニング娘。'26",
+    "kana": "もーにんぐむすめ",
+    "aliases": ["モー娘", "もーむす", "ハロプロ"],
+    "defaultTeam": "red",
+    "pastAppearances": 10,
+    "genres": ["アイドル"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "kato-miliah",
+    "name": "JUJU",
+    "kana": "じゅじゅ",
+    "aliases": ["ジュジュ"],
+    "defaultTeam": "red",
+    "pastAppearances": 2,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "nakajima-mika",
+    "name": "中島美嘉",
+    "kana": "なかしまみか",
+    "aliases": ["みか"],
+    "defaultTeam": "red",
+    "pastAppearances": 9,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "arashi",
+    "name": "嵐",
+    "kana": "あらし",
+    "aliases": ["ARASHI", "アラシ"],
+    "defaultTeam": "white",
+    "pastAppearances": 12,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "imase",
+    "name": "imase",
+    "kana": "いませ",
+    "aliases": ["イマセ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "ini",
+    "name": "INI",
+    "kana": "あいえぬあい",
+    "aliases": ["アイエヌアイ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "andteam",
+    "name": "&TEAM",
+    "kana": "えんてぃーむ",
+    "aliases": ["エンチーム", "エンティーム"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["アイドル", "K-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "official-higedandism",
+    "name": "Official髭男dism",
+    "kana": "おふぃしゃるひげだんでぃずむ",
+    "aliases": ["ヒゲダン", "ひげだん", "髭男", "higedan"],
+    "defaultTeam": "white",
+    "pastAppearances": 4,
+    "genres": ["バンド", "J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "omoinotake",
+    "name": "Omoinotake",
+    "kana": "おもいのたけ",
+    "aliases": ["オモイノタケ", "おもたけ"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "orange-range",
+    "name": "ORANGE RANGE",
+    "kana": "おれんじれんじ",
+    "aliases": ["オレンジレンジ"],
+    "defaultTeam": "white",
+    "pastAppearances": 3,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "kitani-tatsuya",
+    "name": "キタニタツヤ",
+    "kana": "きたにたつや",
+    "aliases": ["キタニ", "きたに"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "king-gnu",
+    "name": "King Gnu",
+    "kana": "きんぐぬー",
+    "aliases": ["キングヌー", "ヌー", "常田大希"],
+    "defaultTeam": "white",
+    "pastAppearances": 2,
+    "genres": ["バンド", "J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "king-and-prince",
+    "name": "King & Prince",
+    "kana": "きんぐあんどぷりんす",
+    "aliases": ["キンプリ", "きんぷり", "KP"],
+    "defaultTeam": "white",
+    "pastAppearances": 6,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "kubo-toshinobu",
+    "name": "久保田利伸",
+    "kana": "くぼたとしのぶ",
+    "aliases": ["久保田"],
+    "defaultTeam": "white",
+    "pastAppearances": 2,
+    "genres": ["J-POP"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "creepy-nuts",
+    "name": "Creepy Nuts",
+    "kana": "くりーぴーなっつ",
+    "aliases": ["クリーピーナッツ", "くりぴ", "R-指定", "DJ松永"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "glay",
+    "name": "GLAY",
+    "kana": "ぐれい",
+    "aliases": ["グレイ"],
+    "defaultTeam": "white",
+    "pastAppearances": 7,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "ketsumeishi",
+    "name": "ケツメイシ",
+    "kana": "けつめいし",
+    "aliases": ["KTM"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "go-hiromi",
+    "name": "郷ひろみ",
+    "kana": "ごうひろみ",
+    "aliases": ["ひろみGO"],
+    "defaultTeam": "white",
+    "pastAppearances": 38,
+    "genres": ["演歌・歌謡曲", "J-POP"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "kocchi-no-kento",
+    "name": "こっちのけんと",
+    "kana": "こっちのけんと",
+    "aliases": ["けんと", "はいよろこんで"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "kobukuro",
+    "name": "コブクロ",
+    "kana": "こぶくろ",
+    "aliases": ["こぶくろ"],
+    "defaultTeam": "white",
+    "pastAppearances": 7,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "sakanaction",
+    "name": "サカナクション",
+    "kana": "さかなくしょん",
+    "aliases": ["サカナ", "山口一郎"],
+    "defaultTeam": "white",
+    "pastAppearances": 2,
+    "genres": ["バンド", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "jo1",
+    "name": "JO1",
+    "kana": "じぇいおーわん",
+    "aliases": ["ジェイオーワン"],
+    "defaultTeam": "white",
+    "pastAppearances": 3,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "junretsu",
+    "name": "純烈",
+    "kana": "じゅんれつ",
+    "aliases": ["じゅんれつ"],
+    "defaultTeam": "white",
+    "pastAppearances": 8,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "sixtones",
+    "name": "SixTONES",
+    "kana": "すとーんず",
+    "aliases": ["ストーンズ", "スト"],
+    "defaultTeam": "white",
+    "pastAppearances": 4,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "snow-man",
+    "name": "Snow Man",
+    "kana": "すのーまん",
+    "aliases": ["スノーマン", "スノ", "すの"],
+    "defaultTeam": "white",
+    "pastAppearances": 2,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "spitz",
+    "name": "スピッツ",
+    "kana": "すぴっつ",
+    "aliases": ["spitz", "草野マサムネ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "stray-kids",
+    "name": "Stray Kids",
+    "kana": "すとれいきっず",
+    "aliases": ["スキズ", "すきず"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "seventeen",
+    "name": "SEVENTEEN",
+    "kana": "せぶんてぃーん",
+    "aliases": ["セブチ", "せぶち"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "sekai-no-owari",
+    "name": "SEKAI NO OWARI",
+    "kana": "せかいのおわり",
+    "aliases": ["セカオワ", "せかおわ"],
+    "defaultTeam": "white",
+    "pastAppearances": 6,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "da-ice",
+    "name": "Da-iCE",
+    "kana": "だいす",
+    "aliases": ["ダイス"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["J-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "timelesz",
+    "name": "timelesz",
+    "kana": "たいむれす",
+    "aliases": ["タイムレス", "Sexy Zone", "セクゾ"],
+    "defaultTeam": "white",
+    "pastAppearances": 6,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "txt",
+    "name": "TOMORROW X TOGETHER",
+    "kana": "とぅもろーばいとぅぎゃざー",
+    "aliases": ["TXT", "トゥバ", "とぅば"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "naniwa-danshi",
+    "name": "なにわ男子",
+    "kana": "なにわだんし",
+    "aliases": ["なにわ"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "number-i",
+    "name": "Number_i",
+    "kana": "なんばーあい",
+    "aliases": ["ナンバーアイ", "平野紫耀"],
+    "defaultTeam": "white",
+    "pastAppearances": 2,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "niihama-leon",
+    "name": "新浜レオン",
+    "kana": "にいはまれおん",
+    "aliases": ["レオン", "膝スラ"],
+    "defaultTeam": "white",
+    "pastAppearances": 2,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "vaundy",
+    "name": "Vaundy",
+    "kana": "ばうんでぃー",
+    "aliases": ["バウンディ", "ばうんでぃ"],
+    "defaultTeam": "white",
+    "pastAppearances": 3,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "back-number",
+    "name": "back number",
+    "kana": "ばっくなんばー",
+    "aliases": ["バックナンバー", "バクナン", "ばくなん"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "bump-of-chicken",
+    "name": "BUMP OF CHICKEN",
+    "kana": "ばんぷおぶちきん",
+    "aliases": ["バンプ", "ばんぷ"],
+    "defaultTeam": "white",
+    "pastAppearances": 2,
+    "genres": ["バンド", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "be-first",
+    "name": "BE:FIRST",
+    "kana": "びーふぁーすと",
+    "aliases": ["ビーファースト", "ビファ", "BMSG"],
+    "defaultTeam": "white",
+    "pastAppearances": 4,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "fukuyama-masaharu",
+    "name": "福山雅治",
+    "kana": "ふくやままさはる",
+    "aliases": ["ましゃ"],
+    "defaultTeam": "white",
+    "pastAppearances": 18,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "fujii-kaze",
+    "name": "藤井 風",
+    "kana": "ふじいかぜ",
+    "aliases": ["ふじいかぜ", "風", "Fujii Kaze"],
+    "defaultTeam": "white",
+    "pastAppearances": 3,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "fuse-akira",
+    "name": "布施明",
+    "kana": "ふせあきら",
+    "aliases": ["ふせ"],
+    "defaultTeam": "white",
+    "pastAppearances": 26,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "hoshino-gen",
+    "name": "星野 源",
+    "kana": "ほしのげん",
+    "aliases": ["ほしのげん", "源さん"],
+    "defaultTeam": "white",
+    "pastAppearances": 11,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "porno-graffitti",
+    "name": "ポルノグラフィティ",
+    "kana": "ぽるのぐらふぃてぃ",
+    "aliases": ["ポルノ", "ぽるの"],
+    "defaultTeam": "white",
+    "pastAppearances": 13,
+    "genres": ["バンド", "J-POP", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "mrs-green-apple",
+    "name": "Mrs. GREEN APPLE",
+    "kana": "みせすぐりーんあっぷる",
+    "aliases": ["ミセス", "みせす", "MGA", "大森元貴"],
+    "defaultTeam": "white",
+    "pastAppearances": 3,
+    "genres": ["バンド", "J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "milk",
+    "name": "M!LK",
+    "kana": "みるく",
+    "aliases": ["ミルク", "佐野勇斗", "EBiDAN"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "miyama-hiroshi",
+    "name": "三山ひろし",
+    "kana": "みやまひろし",
+    "aliases": ["けん玉"],
+    "defaultTeam": "white",
+    "pastAppearances": 11,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "miura-daichi",
+    "name": "三浦大知",
+    "kana": "みうらだいち",
+    "aliases": ["大知"],
+    "defaultTeam": "white",
+    "pastAppearances": 4,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "mr-children",
+    "name": "Mr.Children",
+    "kana": "みすたーちるどれん",
+    "aliases": ["ミスチル", "みすちる"],
+    "defaultTeam": "white",
+    "pastAppearances": 2,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "yamauchi-keisuke",
+    "name": "山内惠介",
+    "kana": "やまうちけいすけ",
+    "aliases": ["惠ちゃん"],
+    "defaultTeam": "white",
+    "pastAppearances": 10,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "yuzu",
+    "name": "ゆず",
+    "kana": "ゆず",
+    "aliases": ["YUZU"],
+    "defaultTeam": "white",
+    "pastAppearances": 15,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "yuuri",
+    "name": "優里",
+    "kana": "ゆうり",
+    "aliases": ["ユーリ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "yonezu-kenshi",
+    "name": "米津玄師",
+    "kana": "よねづけんし",
+    "aliases": ["よねづ", "ハチ", "kenshi yonezu"],
+    "defaultTeam": "white",
+    "pastAppearances": 3,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "radwimps",
+    "name": "RADWIMPS",
+    "kana": "らっどうぃんぷす",
+    "aliases": ["ラッド", "らっど", "野田洋次郎"],
+    "defaultTeam": "white",
+    "pastAppearances": 3,
+    "genres": ["バンド", "J-POP", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "one-ok-rock",
+    "name": "ONE OK ROCK",
+    "kana": "わんおくろっく",
+    "aliases": ["ワンオク", "わんおく", "OOR"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["バンド"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "the-alfee",
+    "name": "THE ALFEE",
+    "kana": "じあるふぃー",
+    "aliases": ["アルフィー", "あるふぃー"],
+    "defaultTeam": "white",
+    "pastAppearances": 2,
+    "genres": ["バンド", "演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "suda-masaki",
+    "name": "菅田将暉",
+    "kana": "すだまさき",
+    "aliases": ["すだ"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "super-beaver",
+    "name": "SUPER BEAVER",
+    "kana": "すーぱーびーばー",
+    "aliases": ["ビーバー", "スパビ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["バンド", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "tani-yuuki",
+    "name": "Tani Yuuki",
+    "kana": "たにゆうき",
+    "aliases": ["タニユウキ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "natori",
+    "name": "なとり",
+    "kana": "なとり",
+    "aliases": ["natori", "ナトリ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "shimizu-shota",
+    "name": "清水翔太",
+    "kana": "しみずしょうた",
+    "aliases": ["しょーた"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "suzuki-masayuki",
+    "name": "鈴木雅之",
+    "kana": "すずきまさゆき",
+    "aliases": ["マーチン"],
+    "defaultTeam": "white",
+    "pastAppearances": 6,
+    "genres": ["J-POP", "演歌・歌謡曲", "アニソン"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "hirai-ken",
+    "name": "平井 堅",
+    "kana": "ひらいけん",
+    "aliases": ["ひらいけん"],
+    "defaultTeam": "white",
+    "pastAppearances": 8,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "man-with-a-mission",
+    "name": "MAN WITH A MISSION",
+    "kana": "まんうぃずあみっしょん",
+    "aliases": ["マンウィズ", "まんうぃず", "MWAM"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["バンド", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "hata-motohiro",
+    "name": "秦 基博",
+    "kana": "はたもとひろ",
+    "aliases": ["はた"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "maki-hohara",
+    "name": "槇原敬之",
+    "kana": "まきはらのりゆき",
+    "aliases": ["マッキー"],
+    "defaultTeam": "white",
+    "pastAppearances": 2,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "southern-all-stars",
+    "name": "サザンオールスターズ",
+    "kana": "さざんおーるすたーず",
+    "aliases": ["サザン", "さざん", "桑田佳祐"],
+    "defaultTeam": "special",
+    "pastAppearances": 5,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["昭和", "平成", "令和"],
+    "note": "特別企画・白組双方の実績あり"
+  },
+  {
+    "id": "bz",
+    "name": "B'z",
+    "kana": "びーず",
+    "aliases": ["ビーズ", "稲葉浩志", "松本孝弘"],
+    "defaultTeam": "special",
+    "pastAppearances": 1,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["平成", "令和"],
+    "note": "第75回 特別企画出場"
+  },
+  {
+    "id": "hikawa-kiyoshi",
+    "name": "氷川きよし",
+    "kana": "ひかわきよし",
+    "aliases": ["KIINA.", "きーな", "キーナ"],
+    "defaultTeam": "special",
+    "pastAppearances": 25,
+    "genres": ["演歌・歌謡曲", "J-POP"],
+    "eras": ["平成", "令和"],
+    "note": "紅白の枠を超えた特別企画でも出場"
+  },
+  {
+    "id": "yuming",
+    "name": "松任谷由実",
+    "kana": "まつとうやゆみ",
+    "aliases": ["ユーミン", "ゆーみん", "荒井由実"],
+    "defaultTeam": "special",
+    "pastAppearances": 7,
+    "genres": ["J-POP", "演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"],
+    "note": "特別企画での出演多数"
+  },
+  {
+    "id": "eikichi-yazawa",
+    "name": "矢沢永吉",
+    "kana": "やざわえいきち",
+    "aliases": ["永ちゃん", "YAZAWA"],
+    "defaultTeam": "special",
+    "pastAppearances": 3,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "sakai-masaaki",
+    "name": "堺正章",
+    "kana": "さかいまさあき",
+    "aliases": ["マチャアキ"],
+    "defaultTeam": "special",
+    "pastAppearances": 7,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "tamaki-koji",
+    "name": "玉置浩二",
+    "kana": "たまきこうじ",
+    "aliases": ["安全地帯"],
+    "defaultTeam": "special",
+    "pastAppearances": 4,
+    "genres": ["J-POP", "演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "nishida-toshiyuki-tribute",
+    "name": "DREAMS COME TRUE",
+    "kana": "どりーむずかむとぅるー",
+    "aliases": ["ドリカム", "どりかむ"],
+    "defaultTeam": "special",
+    "pastAppearances": 15,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "takahashi-yoko",
+    "name": "高橋洋子",
+    "kana": "たかはしようこ",
+    "aliases": ["エヴァ"],
+    "defaultTeam": "special",
+    "pastAppearances": 0,
+    "genres": ["アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "yoshiki",
+    "name": "YOSHIKI",
+    "kana": "よしき",
+    "aliases": ["X JAPAN", "エックス"],
+    "defaultTeam": "special",
+    "pastAppearances": 13,
+    "genres": ["バンド"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "smap",
+    "name": "SMAP",
+    "kana": "すまっぷ",
+    "aliases": ["スマップ"],
+    "defaultTeam": "special",
+    "pastAppearances": 23,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["平成"]
+  },
+  {
+    "id": "akina-and-seiko",
+    "name": "中島みゆき",
+    "kana": "なかじまみゆき",
+    "aliases": ["みゆき"],
+    "defaultTeam": "special",
+    "pastAppearances": 2,
+    "genres": ["演歌・歌謡曲", "J-POP"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "yamashita-tatsuro",
+    "name": "山下達郎",
+    "kana": "やましたたつろう",
+    "aliases": ["達郎"],
+    "defaultTeam": "special",
+    "pastAppearances": 0,
+    "genres": ["J-POP"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "takeuchi-mariya",
+    "name": "竹内まりや",
+    "kana": "たけうちまりや",
+    "aliases": ["まりや"],
+    "defaultTeam": "special",
+    "pastAppearances": 1,
+    "genres": ["J-POP"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "oda-kazumasa",
+    "name": "小田和正",
+    "kana": "おだかずまさ",
+    "aliases": ["オフコース"],
+    "defaultTeam": "special",
+    "pastAppearances": 0,
+    "genres": ["J-POP"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "matsudaira-ken",
+    "name": "松平 健",
+    "kana": "まつだいらけん",
+    "aliases": ["マツケン", "まつけん"],
+    "defaultTeam": "special",
+    "pastAppearances": 2,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "kuroyanagi-disney",
+    "name": "ディズニーファンタジーメドレー",
+    "kana": "でぃずにーふぁんたじーめどれー",
+    "aliases": ["ディズニー", "Disney"],
+    "defaultTeam": "special",
+    "pastAppearances": 0,
+    "genres": ["アニソン", "J-POP"],
+    "eras": ["令和"],
+    "note": "恒例の特別コラボ企画枠"
+  },
+  {
+    "id": "hatsune-miku",
+    "name": "初音ミク",
+    "kana": "はつねみく",
+    "aliases": ["ミク", "ボカロ", "VOCALOID"],
+    "defaultTeam": "special",
+    "pastAppearances": 0,
+    "genres": ["アニソン", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "sakamoto-kyu-tribute",
+    "name": "放送100年 昭和・平成・令和 名曲メドレー",
+    "kana": "ほうそうひゃくねんめいきょくめどれー",
+    "aliases": ["特別メドレー", "NHK"],
+    "defaultTeam": "special",
+    "pastAppearances": 0,
+    "genres": ["演歌・歌謡曲", "J-POP"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "anpanman-special",
+    "name": "アンパンマン 紅白特別ステージ",
+    "kana": "あんぱんまんこうはくとくべつすてーじ",
+    "aliases": ["あんぱん", "やなせたかし"],
+    "defaultTeam": "special",
+    "pastAppearances": 0,
+    "genres": ["アニソン"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "bts",
+    "name": "BTS",
+    "kana": "びーてぃーえす",
+    "aliases": ["防弾少年団", "バンタン"],
+    "defaultTeam": "special",
+    "pastAppearances": 0,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "blackpink",
+    "name": "BLACKPINK",
+    "kana": "ぶらっくぴんく",
+    "aliases": ["ブルピン", "ぶるぴん"],
+    "defaultTeam": "special",
+    "pastAppearances": 0,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "l-arc-en-ciel",
+    "name": "L'Arc〜en〜Ciel",
+    "kana": "らるくあんしえる",
+    "aliases": ["ラルク", "らるく", "hyde"],
+    "defaultTeam": "white",
+    "pastAppearances": 5,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "fujimoto-miki",
+    "name": "鈴木愛理",
+    "kana": "すずきあいり",
+    "aliases": ["あいり", "℃-ute"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["アイドル", "J-POP", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "koda-akiko",
+    "name": "広瀬香美",
+    "kana": "ひろせこうみ",
+    "aliases": ["冬の女王"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "kawanishi-natsuki",
+    "name": "乃紫",
+    "kana": "のあ",
+    "aliases": ["noa", "ノア"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "suis-saya",
+    "name": "コレサワ",
+    "kana": "これさわ",
+    "aliases": ["koresawa"],
+    "defaultTeam": "red",
+    "pastAppearances": 0,
+    "genres": ["J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "yamamoto-sayaka",
+    "name": "松浦亜弥",
+    "kana": "まつうらあや",
+    "aliases": ["あやや"],
+    "defaultTeam": "red",
+    "pastAppearances": 5,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["平成"]
+  },
+  {
+    "id": "koyama-yuko",
+    "name": "小泉今日子",
+    "kana": "こいずみきょうこ",
+    "aliases": ["キョンキョン"],
+    "defaultTeam": "red",
+    "pastAppearances": 5,
+    "genres": ["アイドル", "演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "saito-kazuyoshi",
+    "name": "斉藤和義",
+    "kana": "さいとうかずよし",
+    "aliases": ["せっちゃん"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "koda-gackt",
+    "name": "GACKT",
+    "kana": "がくと",
+    "aliases": ["ガクト"],
+    "defaultTeam": "white",
+    "pastAppearances": 5,
+    "genres": ["J-POP", "バンド"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "tm-revolution",
+    "name": "西川貴教",
+    "kana": "にしかわたかのり",
+    "aliases": ["T.M.Revolution", "TMR"],
+    "defaultTeam": "white",
+    "pastAppearances": 5,
+    "genres": ["J-POP", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "makaroni-enpitsu",
+    "name": "マカロニえんぴつ",
+    "kana": "まかろにえんぴつ",
+    "aliases": ["マカえん", "まかえん"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "saucy-dog",
+    "name": "Saucy Dog",
+    "kana": "さうしーどっぐ",
+    "aliases": ["サウシー", "さうしー"],
+    "defaultTeam": "white",
+    "pastAppearances": 1,
+    "genres": ["バンド", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "kaneyorimasaru",
+    "name": "sumika",
+    "kana": "すみか",
+    "aliases": ["スミカ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["バンド", "J-POP", "アニソン"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "spyair",
+    "name": "SPYAIR",
+    "kana": "すぱいえあー",
+    "aliases": ["スパイエアー"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["バンド", "アニソン"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "gemini-rize",
+    "name": "RIIZE",
+    "kana": "らいず",
+    "aliases": ["ライズ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "enhypen",
+    "name": "ENHYPEN",
+    "kana": "えんはいぷん",
+    "aliases": ["エナプ", "えなぷ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["K-POP", "アイドル"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "aegroup",
+    "name": "Aぇ! group",
+    "kana": "ええぐるーぷ",
+    "aliases": ["えぇぐるーぷ", "Aぇ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "west",
+    "name": "WEST.",
+    "kana": "うえすと",
+    "aliases": ["ジャニーズWEST", "ウエスト"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "hana-hana",
+    "name": "Travis Japan",
+    "kana": "とらびすじゃぱん",
+    "aliases": ["トラジャ", "とらじゃ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["アイドル", "J-POP"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "fukuda-kouhei",
+    "name": "福田こうへい",
+    "kana": "ふくだこうへい",
+    "aliases": ["こうへい"],
+    "defaultTeam": "white",
+    "pastAppearances": 4,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["平成", "令和"]
+  },
+  {
+    "id": "itsuki-hiroshi",
+    "name": "五木ひろし",
+    "kana": "いつきひろし",
+    "aliases": ["五木"],
+    "defaultTeam": "white",
+    "pastAppearances": 50,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "kitajima-saburo",
+    "name": "北島三郎",
+    "kana": "きたじまさぶろう",
+    "aliases": ["サブちゃん"],
+    "defaultTeam": "white",
+    "pastAppearances": 50,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "hosokawa-takashi",
+    "name": "細川たかし",
+    "kana": "ほそかわたかし",
+    "aliases": ["たかし"],
+    "defaultTeam": "white",
+    "pastAppearances": 39,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "tokunaga-hideaki",
+    "name": "德永英明",
+    "kana": "とくながひであき",
+    "aliases": ["徳永英明"],
+    "defaultTeam": "white",
+    "pastAppearances": 10,
+    "genres": ["J-POP", "演歌・歌謡曲"],
+    "eras": ["昭和", "平成", "令和"]
+  },
+  {
+    "id": "tatsumi-yuto",
+    "name": "辰巳ゆうと",
+    "kana": "たつみゆうと",
+    "aliases": ["ゆうと"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["令和"]
+  },
+  {
+    "id": "sanada-naoki",
+    "name": "真田ナオキ",
+    "kana": "さなだなおき",
+    "aliases": ["ナオキ"],
+    "defaultTeam": "white",
+    "pastAppearances": 0,
+    "genres": ["演歌・歌謡曲"],
+    "eras": ["令和"]
+  }
+]
